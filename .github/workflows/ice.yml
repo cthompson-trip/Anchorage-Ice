@@ -1,0 +1,36 @@
+yaml
+name: Update ice report
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ice
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read the city page
+        run: node scrape.mjs
+      - name: Save ice.json if it changed
+        run: |
+          if [ -n "$(git status --porcelain ice.json)" ]; then
+            git config user.name "ice-feed"
+            git config user.email "ice-feed@users.noreply.github.com"
+            git add ice.json
+            git commit -m "Update ice report"
+            git push
+          else
+            echo "Nothing to save."
+          fi
