@@ -1,0 +1,66 @@
+{
+  "v": 1,
+  "source": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+  "checkedAt": "2026-12-10T19:17:08.494Z",
+  "changedAt": "2026-12-10T19:17:08.494Z",
+  "lakes": [
+    {
+      "name": "Cheney Lake",
+      "depth": "9 in",
+      "depthIn": 9,
+      "condition": "Establishing Ice (Closed)"
+    },
+    {
+      "name": "Cuddy Family Midtown Park - Skating Pond",
+      "depth": "8.5 in",
+      "depthIn": 8.5,
+      "condition": "Establishing Ice (Closed)"
+    },
+    {
+      "name": "Westchester Lagoon",
+      "depth": "9.5 in",
+      "depthIn": 9.5,
+      "condition": "Establishing Ice (Closed)"
+    }
+  ],
+  "otherLakes": [
+    {
+      "name": "DeLong Lake",
+      "depth": "9.5 in",
+      "depthIn": 9.5,
+      "condition": "N/A"
+    },
+    {
+      "name": "Jewel Lake",
+      "depth": "10 in",
+      "depthIn": 10,
+      "condition": "N/A"
+    }
+  ],
+  "rinks": [
+    {
+      "name": "Chanshtnu Muldoon Park - Skating Ribbon",
+      "condition": "Excellent"
+    },
+    {
+      "name": "Cuddy Family Midtown Park - Skating Oval",
+      "condition": "Excellent"
+    },
+    {
+      "name": "Delaney Hockey",
+      "condition": "Good"
+    },
+    {
+      "name": "Delaney Figure Skating",
+      "condition": "Closed - Ice is being established"
+    },
+    {
+      "name": "Bonnie Cusack Memorial Rinks",
+      "condition": "Maintained by Alpine Services · 907-277-2050"
+    },
+    {
+      "name": "Tikishla - Scotty Gomez",
+      "condition": "Excellent"
+    }
+  ]
+}
